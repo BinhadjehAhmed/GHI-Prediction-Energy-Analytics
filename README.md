@@ -2,7 +2,7 @@
 
 Predicting Global Horizontal Irradiance (GHI) from smart meter and weather data, and analysing how solar irradiance drives a household's grid import and export.
 
-Group project for **EEEB4113 Data Analytics for Engineers**, Universiti Tenaga Nasional (UNITEN), Semester 2 2025/2026.
+Project for **EEEB4113 Data Analytics for Engineers**, Universiti Tenaga Nasional (UNITEN), Semester 2 2025/2026.
 
 ![Predicted vs actual GHI](images/01_predicted_vs_actual_ghi.png)
 
