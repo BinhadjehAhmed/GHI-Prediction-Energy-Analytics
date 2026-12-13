@@ -63,18 +63,6 @@ Models were evaluated on a held-out test set (23 to 28 February 2022), using a c
 └── README.md
 ```
 
-## How to Run
-
-1. Clone the repository.
-2. Install the dependencies:
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn xgboost openpyxl jupyter
-   ```
-3. Place the dataset (Excel file) in the location the notebook loads it from. The dataset is **not included** in this repository.
-4. Open `Group_04.ipynb` and run all cells from top to bottom.
-
-All models use `random_state=42` for reproducibility.
-
 ## Limitations and Future Work
 
 - **Import is used as a feature but is itself affected by GHI.** This makes the models nowcasters rather than true forecasters. An ablation study without Import is the most important next step.
@@ -85,11 +73,3 @@ All models use `random_state=42` for reproducibility.
 
 Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost, Jupyter Notebook.
 
-## Team
-
-Group 04, Section 02T, supervised by Ir. Dr. Prajindra Sankar Krishnan.
-
-- Abdelrahman Esameldin Soliman Adam
-- Musab Omer Mahgoub Elmandi
-- Mohamed Edris Braima Gadelkareem
-- Binhadjeh Ahmed Tareq Rajab
