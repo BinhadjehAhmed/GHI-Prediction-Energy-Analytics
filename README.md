@@ -57,8 +57,8 @@ Models were evaluated on a held-out test set (23 to 28 February 2022), using a c
 
 ```
 .
-├── Group_04.ipynb                              # Full analysis notebook
-├── Group_Project_Report_Group_04_no_cover.pdf  # Written report
+├── GHI Prediction & Energy Analytics Project.ipynb                              # Full analysis notebook
+├── GHI Prediction & Energy Analytics Project.pdf  # Written report
 ├── images/                                     # Plots used in this README
 └── README.md
 ```
